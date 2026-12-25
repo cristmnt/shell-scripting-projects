@@ -1,0 +1,33 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# AWS credentials and configuration
+.aws/
+credentials
+
+# Private keys
+*.pem
+*.key
+*.ppk
+
+# Log files
+*.log
+logs/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*~
+
+# VS Code settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated output
+output/
