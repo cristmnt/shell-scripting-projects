@@ -18,7 +18,7 @@ This repository contains hands-on scripts focused on system monitoring, AWS reso
 | No. | Project Name | Description | Status |
 |-----|--------------|-------------|--------|
 | 01 | AWS Resource List | Lists AWS resources using AWS CLI and Bash scripting | Completed |
-| 02 | GitHub Repository Access Auditor | Lists all GitHub repository collaborators who have read access using the GitHub API | Completed |
+| 02 | GitHub Read Access | Lists all GitHub repository collaborators who have read access using the GitHub API | Completed |
 
 ## 🛠️ Technologies & Concepts
 
